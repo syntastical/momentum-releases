@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "momentum@omnistk.com": {
+      "updates": [
+        {
+          "version": "0.5.0",
+          "update_link": "https://github.com/syntastical/momentum-releases/releases/download/v0.5.0/momentum-firefox-0.5.0.xpi",
+          "update_hash": "sha256:13a9c75e3da065e53eef7696bf0bf71fdfc2ca2bbe90f76811aa820f3c6d1bd0",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
